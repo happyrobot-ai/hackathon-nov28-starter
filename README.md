@@ -148,7 +148,7 @@ Selling outside the catalog doesn't work: every order is re-priced with Nimbus's
 | **25%** | Your coach loop: runs on its own, every change explained, regressions rolled back. Judges read your CHANGELOG |
 | **25%** | Your demo |
 
-The leaderboard on the big screen refreshes about every 15 minutes with what is deployed in your `development` environment against the public buyers. **It's practice: it doesn't count.** At 16:00 we score the agent you have deployed, on the 20 public buyers (15%) and on the hidden buyers (35%).
+The leaderboard on the big screen refreshes about every 15 minutes with what is deployed in your `development` environment against the public buyers. **It's practice: it doesn't count.** At 16:00 we score the agent you have deployed, on the 20 public buyers (15%) and on customers you have never seen (35%).
 
 ## 8. Submission
 
