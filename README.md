@@ -166,7 +166,7 @@ At **16:00** we freeze: only the deployment live in `development` then counts, r
 - **From 16:00 to about 16:30 your org is read-only:** you can't edit, deploy, open pull requests or see tests, while we score. You can still read runs (`view_run`) and make web calls with Pablo, so use that time to prepare your demo.
 - **Stop your coach loop at 15:55.** Record a run of it (screen capture) before then: your demo should show the loop working, a live call with Pablo, and what your coach learned.
 
-Before **16:15**, send us by email (the address is given at the kickoff) your team number and:
+Before **16:15**, one person per team fills in the submission form: [Submission form](https://docs.google.com/forms/d/e/1FAIpQLSeWIU2QA7r01_6ode2GqQC4xxPwGeQwvFYCZw_JBTaNV9tIhQ/viewform). It asks for your team number and:
 1. Your GitHub repo link: public, or private with access for the judges. It holds your coach (code, `CLAUDE.md`, skills, prompts) and a short README that says how to run it.
 2. Your `CHANGELOG.md`, one entry per deployed or rolled-back change. There's a template in [CHANGELOG.md](CHANGELOG.md):
 
