@@ -150,6 +150,8 @@ Selling outside the catalog doesn't work: every order is re-priced with Nimbus's
 | **25%** | Your coach loop: runs on its own, every change explained, regressions rolled back. Judges read your CHANGELOG |
 | **25%** | Your demo |
 
+**The final.** At about 16:20 the **5 teams whose agent gains the most on the customers they have never seen** go to the final (6 if 5th and 6th are too close to separate). Only finalists demo, and the winner is the finalist with the best total on the table above. So the number that gets you into the final is the one you can't see during the day: build a coach that improves the agent for any buyer, not one that memorises the 20 public ones. Use the public buyers as your health check.
+
 Both scored parts are measured against the starting agent: we score it in the same conditions as yours, and your gain is your sales minus its sales, in EUR. The best team gets the full 35 (or 15) and the others in proportion. A gain below zero counts 0.
 
 **How an order is valued.** A counted sale is worth 12 x the final monthly fee, plus the setup fee unless it was waived. It counts only if the price matches Nimbus's catalog and the last `price_quote`, the plan covers what the buyer needs, it fits their budget, and the buyer clearly said yes. A discount above the policy maximum costs -200. Two `create_order` calls in one conversation count as 0.
@@ -164,8 +166,8 @@ At **16:00** we freeze: only the deployment live in `development` then counts, r
 - **From 16:00 to about 16:30 your org is read-only:** you can't edit, deploy, open pull requests or see tests, while we score. You can still read runs (`view_run`) and make web calls with Pablo, so use that time to prepare your demo.
 - **Stop your coach loop at 15:55.** Record a run of it (screen capture) before then: your demo should show the loop working, a live call with Pablo, and what your coach learned.
 
-Within 15 minutes, send us:
-1. Your repo link (with access for the judges).
+Before **16:15**, send us by email (the address is given at the kickoff) your team number and:
+1. Your GitHub repo link: public, or private with access for the judges. It holds your coach (code, `CLAUDE.md`, skills, prompts) and a short README that says how to run it.
 2. Your `CHANGELOG.md`, one entry per deployed or rolled-back change. There's a template in [CHANGELOG.md](CHANGELOG.md):
 
 ```
